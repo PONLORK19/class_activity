@@ -1,0 +1,15 @@
+   48  history | tail -n 50 > /home/ponlork/class_activity1/syscall_commands_history.txt
+   49  cd ..
+   50  ls
+   51  cd ..
+   52  ls
+   53  cd ponlork
+   54  ls
+   55  exit 
+   56  ls
+   57  mkdir class_activity2
+   58  cd class_activity2
+   59  nano forkchild.c
+   60  gcc -o forkchild forkchild.c
+   61  ./forkchild > result_forkresult.txt
+   62  history | tail -n 15 > command_used_forkchild.txt
