@@ -1,0 +1,48 @@
+    1  ls
+    2  mkdir class_activity1
+    3  cd class_activity1
+    4  nano syscall1.c
+    5  gcc syscall1.c -o syscall1
+    6  sudo apt install gcc 
+    7  gcc syscall1.c -o syscall1
+    8  ls
+    9  ./syscall1.c
+   10  ./syscall1
+   11  cd ..
+   12  cd class_activity1
+   13  nano nano copyfilesyscall.c
+   14  gcc copyfilesyscall.c -o copyfilesyscall
+   15  ./copyfilesyscall
+   16  gcc copyfilesyscall.c -o copyfilesyscall
+   17  nano copyfilesyscall.c
+   18  gcc copyfilesyscall.c -o copyfilesyscall
+   19  ./copyfilesyscall
+   20  ls
+   21  cd ..
+   22  ls
+   23  cd class_activity1
+   24  ls
+   25  nano syscall1.c
+   26  gcc syscall1.c -o syscall1
+   27  ./syscall1
+   28  nano syscall1.c
+   29  gcc syscall1.c -o syscall1
+   30  ./syscall1
+   31  remove copyresult.txt
+   32  rm copyresult.txt
+   33  rm nano
+   34  rm syscall1
+   35  ls
+   36  nano copyfilesyscall1.c
+   37  nano copyfilesyscall1.c -o copyfilesyscall1
+   38  nano copyfilesyscall1.c
+   39  gcc copyfilesyscall1.c -o copyfilesyscall1
+   40  ./copyfilesyscall1
+   41  ls
+   42  echo "This is the content of result.txt" > result.txt
+   43  ls
+   44  gcc copyfilesyscall1.c -o copyfilesyscall1
+   45  ./copyfilesyscall1
+   46  cat copyresult.txt
+   47  ls
+   48  history | tail -n 50 > /home/ponlork/class_activity1/syscall_commands_history.txt
