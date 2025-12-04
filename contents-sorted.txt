@@ -1,0 +1,16 @@
+drwx------ 6 ponlork ponlork 4096 Nov 19 10:31 snap
+drwxr-xr-x 2 ponlork ponlork 4096 Nov 13 09:15 Documents
+drwxr-xr-x 2 ponlork ponlork 4096 Oct 16 23:08 Downloads
+drwxr-xr-x 2 ponlork ponlork 4096 Oct 16 23:08 Music
+drwxr-xr-x 2 ponlork ponlork 4096 Oct 16 23:08 Pictures
+drwxr-xr-x 2 ponlork ponlork 4096 Oct 16 23:08 Public
+drwxr-xr-x 2 ponlork ponlork 4096 Oct 16 23:08 Templates
+drwxr-xr-x 2 ponlork ponlork 4096 Oct 16 23:08 Videos
+drwxr-xr-x 3 ponlork ponlork 4096 Nov 13 09:14 Desktop
+drwxrwxr-x 2 ponlork ponlork 4096 Nov 27 14:32 Lab04
+drwxrwxr-x 3 ponlork ponlork 4096 Nov 13 08:51 Lab3
+drwxrwxr-x 3 ponlork ponlork 4096 Nov 27 13:48 class_activity1
+drwxrwxr-x 3 ponlork ponlork 4096 Nov 27 13:51 class_activity2
+drwxrwxr-x 5 ponlork ponlork 4096 Nov 26 10:07 class_activity3
+drwxrwxr-x 5 ponlork ponlork 4096 Nov 27 13:36 Lab2
+total 60
